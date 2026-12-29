@@ -7,7 +7,7 @@ I care about building AI agents that remember, reason, and improve over time.
 ### Research
 
 - **[CogMem](https://github.com/Silent-Rain02/CogMem)** — Evolvable, provenance-aware memory for long-term dialogue. ([EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1014/))
-- **[EcphoryRAG](https://github.com/Silent-Rain02/EcphoryRAG)** — Cue-driven associative retrieval for multi-hop reasoning. ([ICLR 2026](https://openreview.net/pdf/c2bce52b25a4d3c9bc5dc12f2e065137ed926255.pdf))
+- **[EcphoryRAG](https://github.com/Silent-Rain02/EcphoryRAG)** — Cue-driven associative retrieval for multi-hop reasoning. ([ICLR 2026 MemAgents workshop](https://iclr.cc/virtual/2026/10021255))
 
 ### Open-source projects
 
