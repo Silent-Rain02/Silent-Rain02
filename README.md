@@ -1,24 +1,17 @@
-# Hi, I'm Zirui Liao (廖子睿)
+# Zirui Liao (廖子睿)
 
-**I build agents that turn failure into controlled improvement.**
+I'm an M.S. student in AI at Tsinghua University, working on **agent memory, self-evolution, and Agentic RL**. Previously, I interned at ByteDance and OPPO AI Center.
 
-I am an M.S. student in Artificial Intelligence at Tsinghua University and an Agent Algorithm Intern at ByteDance. My work sits at the intersection of **Agent self-evolution, Agent Memory, and Agentic RL**.
+I care about building AI agents that remember, reason, and improve over time.
 
-The question I care about is simple: how can an agent learn from long-horizon traces without corrupting memory, overfitting to hard cases, or losing auditability?
+### Research
 
-My approach is to make improvement a gated loop:
+- **[CogMem](https://github.com/Silent-Rain02/CogMem)** — Evolvable, provenance-aware memory for long-term dialogue. ([EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1014/))
+- **[EcphoryRAG](https://github.com/Silent-Rain02/EcphoryRAG)** — Cue-driven associative retrieval for multi-hop reasoning. ([ICLR 2026](https://openreview.net/pdf/c2bce52b25a4d3c9bc5dc12f2e065137ed926255.pdf))
 
-1. **Observe** the complete trace, evidence, and human adjudication.
-2. **Distill** bounded Memory or Workflow updates with triggers, counterexamples, and stopping conditions.
-3. **Verify** them with protective backtests, OOD evaluation, human adoption, versioning, and rollback.
+### Open-source projects
 
-### Selected work
+- **[RememLife](https://github.com/Silent-Rain02/rememlife)** — A local-first personal memory archive.
+- **[InkEcho](https://github.com/Silent-Rain02/inkecho)** — A source-grounded workspace for literary creation.
 
-- **TraceForge** — a domain-bounded framework for safe Memory and Workflow self-evolution, validated across language judgment, planning, math, and tool-use tasks.
-- **[EcphoryRAG](https://github.com/Silent-Rain02/EcphoryRAG)** — first-author work on cue-driven associative memory with lightweight writes and deep reconstruction at read time.
-- **PEC²F** — first-author EMNLP 2026 work on evolvable cognitive memory for long-term dialogue.
-- **[InkEcho](https://github.com/Silent-Rain02/inkecho)** — a local-first literary creation workspace with source-cited QA, versioned facts, and future-plot isolation.
-
-Previously, I worked on Deep Research Agents and Agentic RL infrastructure at OPPO AI Center.
-
-**[Personal site](https://silent-rain02.github.io/Slient-Rain02.github.io/)** · **[Google Scholar](https://scholar.google.com/citations?user=itp9t4oAAAAJ&hl=en)** · **[Email](mailto:liaozr24@gmail.com)**
+[Personal website](https://silent-rain02.github.io/Slient-Rain02.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=itp9t4oAAAAJ&hl=en) · [Email](mailto:liaozr24@gmail.com)
